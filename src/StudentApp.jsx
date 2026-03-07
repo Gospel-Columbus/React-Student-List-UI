@@ -1,0 +1,1 @@
+// I choosed to use one component instead of two
